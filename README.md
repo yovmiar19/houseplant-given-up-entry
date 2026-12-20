@@ -22,6 +22,15 @@ half-dead plant to a windowsill and felt virtuous about it is the one
 being accused. 86 characters, one line, punchline in the final three
 words.
 
+## Why this line
+
+The brief asks for a plant that has *given up*, not one that is
+merely thirsty. So the line refuses the rescue itself: being moved
+to the sunny spot is the owner's guilty, too-late gesture, and the
+plant would rather keep the corner it was abandoned in — dying
+included, named plainly in the last three words. No plea for water,
+no hope of recovery, just deadpan surrender.
+
 ## Run
 
 ```sh
